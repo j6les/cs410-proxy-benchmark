@@ -1,0 +1,6 @@
+filters.txt
+filters_*.txt
+benchmark_results/
+__pycache__/
+*.docx
+.DS_Store
