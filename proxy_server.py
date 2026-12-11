@@ -319,7 +319,7 @@ def main():
     server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     server_socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
     server_socket.bind((args.host, args.port))
-    server_socket.listen(64)
+    server_socket.listen(256)
 
     mode_str = "SINGLE-THREADED" if args.single_threaded else "MULTI-THREADED"
     filter_str = "O(N) LIST" if args.linear_filter else "O(1) SET"
