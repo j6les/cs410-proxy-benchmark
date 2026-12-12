@@ -132,7 +132,8 @@ def write_csv(path, rows):
 
 def save_plot(fig, path):
     fig.tight_layout()
-    fig.savefig(path, dpi=200)
+    # bbox_inches="tight" keeps long titles and labels from being clipped at the image edge
+    fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
     print(f"  [saved] {path}")
 
